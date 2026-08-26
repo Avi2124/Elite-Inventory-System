@@ -17,18 +17,36 @@ import transactionRoutes from "./routes/inventoryTransactionRoutes.js";
 
 const app = express();
 app.use(helmet());
-app.use(cors({
-    origin: "http://localhost:5173",
+// app.use(cors({
+//     origin: "http://localhost:5173",
+//     credentials: true,
+// }));
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://elite-inventory-system-1.onrender.com",
+];
+app.use(
+  cors({
+    origin: (origin, callback) => {
+      if (!origin) {
+        return callback(null, true);
+      }
+      if (allowedOrigins.includes(origin)) {
+        return callback(null, true);
+      }
+      return callback(new Error("Not allowed by CORS"));
+    },
     credentials: true,
-}));
+  }),
+);
 app.use(express.json());
 app.use(morgan("dev"));
 app.use(cookieParser());
 app.get("/", (req, res) => {
-    res.status(200).json({
-        success: true,
-        message: "Inventory API is running successfully."
-    });
+  res.status(200).json({
+    success: true,
+    message: "Inventory API is running successfully.",
+  });
 });
 app.use("/api/auth", authRoutes);
 app.use("/api/products", productRoutes);
