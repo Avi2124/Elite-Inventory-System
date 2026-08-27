@@ -127,9 +127,8 @@ button {
   background: transparent;
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 8px;
   color: white;
-  font-size: 13px;
 }
 
 .user-info {
@@ -316,14 +315,14 @@ button {
     font-size: 17px;
   }
 
-  /* .navbar-actions {
+  .navbar-actions {
     gap: 10px;
-  } */
+  }
 
-  /* .navbar-actions button {
+  .navbar-actions button {
     font-size: 13px;
     gap: 5px;
-  } */
+  }
 
   .navbar-actions button svg {
     width: 17px;
