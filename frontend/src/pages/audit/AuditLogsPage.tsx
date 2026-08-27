@@ -41,7 +41,7 @@ export function AuditLogsPage() {
         action: actionFilter !== "ALL" ? actionFilter : undefined,
       });
 
-      console.log("AUDIT LOG API RESPONSE:", response.data);
+      // console.log("AUDIT LOG API RESPONSE:", response.data);
 
       const data = response.data?.data ?? response.data;
 
@@ -208,7 +208,7 @@ export function AuditLogsPage() {
 
           <option value="DELETE">Delete</option>
 
-          <option value="LOGIN">Login</option>
+          {/* <option value="LOGIN">Login</option> */}
         </select>
 
         {(search || actionFilter !== "ALL") && (

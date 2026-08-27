@@ -3276,3 +3276,79 @@ button {
     padding: 20px;
   }
 }
+
+/* ==========================================
+   AUTH LOADING SCREEN
+========================================== */
+
+.auth-loading-screen {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #f8fafc;
+}
+
+.auth-loading-card {
+  width: min(380px, 100%);
+  padding: 42px 32px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
+.auth-loading-logo {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+  background: #2563eb;
+  color: #ffffff;
+
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25);
+}
+
+.auth-loading-card h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.auth-loading-card p {
+  margin: 8px 0 24px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.auth-loading-spinner {
+  margin-bottom: 10px;
+  color: #2563eb;
+  animation: auth-loading-spin 1s linear infinite;
+}
+
+.auth-loading-card span {
+  display: block;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+@keyframes auth-loading-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+

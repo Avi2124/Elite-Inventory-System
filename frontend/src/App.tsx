@@ -12,6 +12,7 @@ import InventoryPage from "./pages/inventory/InventoryPage";
 import AuditLogsPage from "./pages/audit/AuditLogsPage";
 import CategoriesPage from "./pages/categories/CategoriesPage";
 import SuppliersPage from "./pages/suppliers/SuppliersPage";
+import EmailPage from "./pages/email/EmailPage";
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
           <Route path="/audit-logs" element={<AuditLogsPage />} />
           <Route path="/categories" element={<CategoriesPage />} />
           <Route path="/suppliers" element={<SuppliersPage />} />
+          <Route path="/email" element={<EmailPage />} />
         </Route>
       </Route>
 

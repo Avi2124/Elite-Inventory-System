@@ -72,16 +72,25 @@ api.interceptors.response.use(
           withCredentials: true,
         },
       );
+
       const newAccessToken = response.data.data.accessToken;
+
       tokenStorage.setToken(newAccessToken);
+
       processQueue(null, newAccessToken);
+
       if (originalRequest.headers) {
         originalRequest.headers.Authorization = `Bearer ${newAccessToken}`;
       }
+
       return api(originalRequest);
     } catch (refreshError) {
       processQueue(refreshError, null);
+
       tokenStorage.removeToken();
+
+      window.location.replace("/login");
+
       return Promise.reject(refreshError);
     } finally {
       isRefreshing = false;

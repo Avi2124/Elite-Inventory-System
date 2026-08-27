@@ -1,0 +1,369 @@
+/* ==================================================
+   EMAIL PAGE
+================================================== */
+
+.email-page {
+  width: 100%;
+}
+
+/* ==================================================
+   RECIPIENT CARD
+================================================== */
+
+.email-recipient-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+
+  margin-bottom: 20px;
+  padding: 20px;
+
+  background: #ffffff;
+  border: 1px solid #e1e5ea;
+  border-radius: 12px;
+}
+
+.email-recipient-card__icon {
+  width: 44px;
+  height: 44px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.email-recipient-card__content {
+  width: 100%;
+}
+
+.email-recipient-card__content h3 {
+  margin: 0 0 5px;
+
+  color: #111827;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.email-recipient-card__content p {
+  margin: 0 0 18px;
+
+  color: #64748b;
+  font-size: 13px;
+}
+
+.email-recipient-card__input {
+  max-width: 520px;
+}
+
+.email-recipient-card__input label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #334155;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.email-recipient-card__input input {
+  width: 100%;
+  height: 42px;
+
+  padding: 0 12px;
+
+  border: 1px solid #d9dee7;
+  border-radius: 7px;
+
+  background: #ffffff;
+  color: #111827;
+
+  font-size: 14px;
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.email-recipient-card__input input::placeholder {
+  color: #94a3b8;
+}
+
+.email-recipient-card__input input:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.email-recipient-card__input input:disabled {
+  background: #f8fafc;
+  cursor: not-allowed;
+}
+
+/* ==================================================
+   SUCCESS / ERROR
+================================================== */
+
+.email-success,
+.email-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 20px;
+
+  padding: 12px 14px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+}
+
+.email-success {
+  border: 1px solid #bbf7d0;
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.email-error {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.email-success span,
+.email-error span {
+  flex: 1;
+}
+
+.email-success button,
+.email-error button {
+  width: 28px;
+  height: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: none;
+  border-radius: 6px;
+
+  background: transparent;
+
+  color: inherit;
+
+  cursor: pointer;
+}
+
+.email-success button:hover,
+.email-error button:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* ==================================================
+   EMAIL SECTION
+================================================== */
+
+.email-section {
+  width: 100%;
+}
+
+.email-section__header {
+  margin-bottom: 14px;
+}
+
+.email-section__header h3 {
+  margin: 0 0 4px;
+
+  color: #1e293b;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.email-section__header p {
+  margin: 0;
+
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ==================================================
+   EMAIL ACTION GRID
+================================================== */
+
+.email-actions-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+/* ==================================================
+   ACTION CARD
+================================================== */
+
+.email-action-card {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 250px;
+
+  padding: 20px;
+
+  background: #ffffff;
+
+  border: 1px solid #e1e5ea;
+  border-radius: 12px;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.email-action-card:hover {
+  transform: translateY(-2px);
+
+  border-color: #cbd5e1;
+
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* ==================================================
+   ACTION ICON
+================================================== */
+
+.email-action-card__icon {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 16px;
+
+  border-radius: 10px;
+}
+
+.email-action-card__icon--test {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.email-action-card__icon--warning {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.email-action-card__icon--summary {
+  background: #f0fdf4;
+  color: #16a34a;
+}
+
+.email-action-card__icon--report {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+/* ==================================================
+   ACTION CONTENT
+================================================== */
+
+.email-action-card__content {
+  flex: 1;
+}
+
+.email-action-card__content h4 {
+  margin: 0 0 7px;
+
+  color: #111827;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.email-action-card__content p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ==================================================
+   ACTION BUTTON
+================================================== */
+
+.email-action-card__button {
+  width: 100%;
+  height: 38px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 20px;
+
+  border: 1px solid #d9dee7;
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #2563eb;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.email-action-card__button:hover {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.email-action-card__button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 900px) {
+  .email-actions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .email-recipient-card {
+    padding: 16px;
+  }
+
+  .email-action-card {
+    min-height: auto;
+    padding: 16px;
+  }
+}
