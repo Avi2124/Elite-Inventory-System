@@ -33,7 +33,7 @@ function Navbar() {
           <Bell size={20} />
         </button>
 
-        <div className="user-info">
+        <div className="user-info-nav">
           <strong>
             {user?.name}
           </strong>

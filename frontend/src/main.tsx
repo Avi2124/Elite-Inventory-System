@@ -4,6 +4,7 @@ import { BrowserRouter } from "react-router-dom";
 
 import "./index.css";
 import "./styles/email.css";
+import "./styles/users.css";
 import App from "./App.tsx";
 
 import { AuthProvider } from "./features/auth/AuthContext";

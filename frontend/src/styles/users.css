@@ -1,0 +1,879 @@
+/* =========================================================
+   USERS PAGE
+========================================================= */
+
+.users-page {
+  width: 100%;
+}
+
+
+/* =========================================================
+   USERS TOOLBAR
+========================================================= */
+
+.users-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.users-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+}
+
+.users-search > svg {
+  position: absolute;
+  left: 14px;
+  color: #64748b;
+  pointer-events: none;
+}
+
+.users-search input {
+  width: 100%;
+  height: 44px;
+  padding: 0 42px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #111827;
+
+  font-size: 14px;
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.users-search input::placeholder {
+  color: #94a3b8;
+}
+
+.users-search input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* =========================================================
+   USER FILTERS
+========================================================= */
+
+.users-filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.users-filters select {
+  min-width: 150px;
+  height: 44px;
+  padding: 0 12px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #374151;
+
+  font-size: 14px;
+  outline: none;
+
+  cursor: pointer;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.users-filters select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* =========================================================
+   USERS TABLE CARD
+========================================================= */
+
+.users-table-card {
+  width: 100%;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.users-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 18px 20px;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.users-table-header h3 {
+  margin: 0 0 4px;
+
+  color: #111827;
+
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.users-table-header p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.users-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+
+/* =========================================================
+   USERS TABLE
+========================================================= */
+
+.users-table {
+  width: 100%;
+  min-width: 850px;
+
+  border-collapse: collapse;
+}
+
+.users-table thead {
+  background: #f9fafb;
+}
+
+.users-table th {
+  padding: 13px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.users-table td {
+  padding: 16px 20px;
+  text-align: center;
+  border-bottom: 1px solid #f1f5f9;
+  align-items: center;
+  justify-content: center;
+  color: #374151;
+
+  font-size: 14px;
+
+  vertical-align: middle;
+}
+
+.users-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.users-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.users-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   USER INFO
+========================================================= */
+
+.user-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  min-width: 220px;
+}
+
+.user-avatar {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.user-info > div:last-child {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.user-info strong {
+  color: #111827;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.user-info span {
+  color: #64748b;
+
+  font-size: 12px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   ROLE BADGES
+========================================================= */
+
+.user-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 5px 9px;
+
+  border-radius: 6px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.user-role--admin {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.user-role--manager {
+  background: #ffedd5;
+  color: #ea580c;
+}
+
+.user-role--staff {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.user-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 5px 9px;
+
+  border-radius: 6px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.user-status--active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.user-status--inactive {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+
+/* =========================================================
+   USER ACTIONS
+========================================================= */
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.user-actions .icon-button {
+  width: 34px;
+  height: 34px;
+
+  padding: 0;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+
+  background: #ffffff;
+  color: #374151;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.user-actions .icon-button:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.user-actions .icon-button.edit {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.user-actions .icon-button.edit:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.user-actions .icon-button.danger {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
+.user-actions .icon-button.danger:hover {
+  background: #b91c1c;
+  border-color: #b91c1c;
+}
+
+.user-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   LOADING / EMPTY
+========================================================= */
+
+.users-state {
+  min-height: 240px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  color: #6b7280;
+
+  font-size: 14px;
+
+  text-align: center;
+}
+
+.users-state.empty {
+  flex-direction: column;
+}
+
+.users-state.empty svg {
+  margin-bottom: 12px;
+
+  color: #94a3b8;
+}
+
+.users-state.empty h4 {
+  margin: 0 0 5px;
+
+  color: #374151;
+
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.users-state.empty p {
+  margin: 0;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   PAGINATION
+========================================================= */
+
+/* ==========================================
+   USERS PAGINATION
+========================================== */
+
+.users-pagination {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px 16px 24px;
+  background: #fff;
+}
+
+.users-pagination__summary {
+  color: #526071;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.users-pagination__summary strong {
+  color: #26364d;
+  font-weight: 700;
+}
+
+.users-pagination__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.users-pagination__controls button {
+  min-width: 100px;
+  height: 42px;
+  padding: 0 15px;
+
+  border: none;
+  border-radius: 7px;
+
+  background: #2563eb;
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    opacity 0.2s ease,
+    transform 0.15s ease;
+}
+
+.users-pagination__controls button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.users-pagination__controls button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.users-pagination__controls button:disabled {
+  background: #7c9be8;
+  color: #fff;
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+.users-pagination__controls span {
+  min-width: 16px;
+  text-align: center;
+
+  color: #111827;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+  .users-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .users-search {
+    max-width: none;
+  }
+
+  .users-filters {
+    width: 100%;
+  }
+
+  .users-filters select {
+    flex: 1;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .users-table-card {
+    border-radius: 10px;
+  }
+
+  .users-table-header {
+    padding: 16px;
+  }
+
+  .users-table th,
+  .users-table td {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .users-pagination {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .users-pagination__info {
+    text-align: center;
+  }
+
+  .users-pagination__controls {
+    justify-content: center;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .users-filters {
+    flex-direction: column;
+  }
+
+  .users-filters select {
+    width: 100%;
+  }
+
+  .users-toolbar .secondary-button {
+    width: 100%;
+  }
+
+  .user-info {
+    min-width: 180px;
+  }
+
+  .user-avatar {
+    width: 38px;
+    height: 38px;
+  }
+
+  .users-pagination__controls button {
+    padding: 0 9px;
+  }
+}
+
+/* =========================================
+   CREATE USER PAGE
+========================================= */
+
+.create-user-page {
+  width: 100%;
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.create-page-header {
+  margin-bottom: 22px;
+}
+
+.create-page-header h2 {
+  margin: 8px 0 4px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #071a36;
+}
+
+.create-page-header p {
+  margin: 0;
+  color: #536b8a;
+  font-size: 14px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 0;
+  border: none;
+  background: transparent;
+
+  color: #536b8a;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.back-link:hover {
+  color: #1f5fe8;
+}
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.create-form-card {
+  width: 100%;
+  background: #ffffff;
+
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   CARD HEADER
+========================================= */
+
+.create-form-card__header {
+  padding: 20px 24px;
+
+  border-bottom: 1px solid #e1e6ed;
+}
+
+.create-form-card__header h3 {
+  margin: 0 0 5px;
+
+  font-size: 17px;
+  font-weight: 700;
+  color: #071a36;
+}
+
+.create-form-card__header p {
+  margin: 0;
+
+  font-size: 13px;
+  color: #536b8a;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.create-form {
+  padding: 24px;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  column-gap: 18px;
+  row-gap: 20px;
+}
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #17345d;
+}
+
+.form-group label span {
+  color: #dc2626;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  height: 42px;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+
+  background: #ffffff;
+
+  color: #071a36;
+  font-size: 14px;
+
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.08);
+}
+
+.form-group input::placeholder {
+  color: #94a3b8;
+}
+
+.form-group small {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.create-form__actions {
+  grid-column: 1 / -1;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+
+  gap: 10px;
+
+  margin-top: 4px;
+  padding-top: 18px;
+
+  border-top: 1px solid #e1e6ed;
+}
+
+.primary-button,
+.secondary-button {
+  min-height: 40px;
+
+  padding: 0 16px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.primary-button {
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.primary-button:hover {
+  background: #1d4ed8;
+}
+
+.primary-button:disabled,
+.secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  border: 1px solid #d6dee8;
+  background: #ffffff;
+  color: #17345d;
+}
+
+.secondary-button:hover {
+  background: #f8fafc;
+}
+
+/* =========================================
+   ALERTS
+========================================= */
+
+.form-alert {
+  padding: 11px 14px;
+  margin-bottom: 18px;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+}
+
+.form-alert--error {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.form-alert--success {
+  border: 1px solid #bbf7d0;
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .create-user-page {
+    padding: 20px 16px;
+  }
+
+  .create-form {
+    grid-template-columns: 1fr;
+  }
+
+  .create-form__actions {
+    grid-column: auto;
+  }
+}

@@ -119,6 +119,12 @@ export function AuditLogsPage() {
       case "LOGIN":
         return "audit-action audit-action--login";
 
+      case "ACTIVATE":
+        return "audit-action audit-action--create";
+
+      case "DEACTIVATE":
+        return "audit-action audit-action--delete";
+
       default:
         return "audit-action";
     }
@@ -205,6 +211,10 @@ export function AuditLogsPage() {
           <option value="CREATE">Create</option>
 
           <option value="UPDATE">Update</option>
+
+          <option value="ACTIVATE">Activate</option>
+
+          <option value="DEACTIVATE">Deactivate</option>
 
           <option value="DELETE">Delete</option>
 

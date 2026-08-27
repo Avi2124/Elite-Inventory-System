@@ -12,6 +12,7 @@ import emailRoutes from "./routes/emailRoutes.js";
 import dashboardRouter from "./routes/dashboardRoutes.js";
 import auditLogRoutes from "./routes/auditLogRoutes.js";
 import transactionRoutes from "./routes/inventoryTransactionRoutes.js";
+import userRoutes from "./routes/userRoutes.js";
 // import swaggerSpec from "./config/swagger.js";
 // import swaggerUi from "swagger-ui-express";
 
@@ -56,6 +57,7 @@ app.use("/api/email", emailRoutes);
 app.use("/api/dashboard", dashboardRouter);
 app.use("/api/audit-logs", auditLogRoutes);
 app.use("/api/inventory-transactions", transactionRoutes);
+app.use("/api/users", userRoutes);
 app.use(errorMiddleware);
 // app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 export default app;

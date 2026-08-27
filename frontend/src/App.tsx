@@ -13,6 +13,9 @@ import AuditLogsPage from "./pages/audit/AuditLogsPage";
 import CategoriesPage from "./pages/categories/CategoriesPage";
 import SuppliersPage from "./pages/suppliers/SuppliersPage";
 import EmailPage from "./pages/email/EmailPage";
+import UsersPage from "./pages/users/UsersPage";
+import CreateUserPage from "./pages/users/CreateUserPage";
+import EditUserPage from "./pages/users/EditUserPage";
 
 function App() {
   return (
@@ -22,6 +25,9 @@ function App() {
       <Route element={<ProtectedRoute />}>
         <Route element={<DashboardLayout />}>
           <Route path="/dashboard" element={<DashboardPage />} />
+          <Route path="/users" element={<UsersPage />} />
+          <Route path="/users/create" element={<CreateUserPage />} />
+          <Route path="/users/:id/edit" element={<EditUserPage />} />
           <Route path="/products" element={<ProductsPage />} />
           <Route path="/products/create" element={<CreateProductPage />} />
           <Route path="/products/:id/edit" element={<EditProductPage />} />

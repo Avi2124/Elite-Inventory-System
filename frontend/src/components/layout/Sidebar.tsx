@@ -6,8 +6,8 @@ import {
   Boxes,
   FileText,
   Mail,
+  Users,
 } from "lucide-react";
-
 import { NavLink } from "react-router-dom";
 
 const navigation = [
@@ -15,6 +15,11 @@ const navigation = [
     label: "Dashboard",
     path: "/dashboard",
     icon: LayoutDashboard,
+  },
+  {
+    label: "Users",
+    path: "/users",
+    icon: Users,
   },
   {
     label: "Products",
@@ -52,8 +57,11 @@ function Sidebar() {
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
-        {/* <h2>Elite Inventory</h2> */}
-        <img className="logo-1" src="Elite-Inventory-Logo.png" alt="Elite Inventory" />
+        <img
+          className="logo-1"
+          src="/Elite-Inventory-Logo.png"
+          alt="Elite Inventory"
+        />
       </div>
 
       <nav className="sidebar-nav">
@@ -65,13 +73,10 @@ function Sidebar() {
               key={item.path}
               to={item.path}
               className={({ isActive }) =>
-                isActive
-                  ? "nav-item active"
-                  : "nav-item"
+                isActive ? "nav-item active" : "nav-item"
               }
             >
               <Icon size={20} />
-
               <span>{item.label}</span>
             </NavLink>
           );
